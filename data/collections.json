@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "collections": [
+    {
+      "id": "179cfb38-d6c3-4ea8-ab98-baa408c5c551",
+      "name": "国宝５城",
+      "total": 5,
+      "minVisits": 0,
+      "path": "data/collection-31373963666233382d643663332d346561382d616239382d626161343038633563353531.json",
+      "cover": "images/treasure.webp",
+      "revision": "2026-12-20T02:49:03.202123Z"
+    }
+  ]
+}

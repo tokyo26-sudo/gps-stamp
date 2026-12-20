@@ -1,0 +1,179 @@
+{
+  "version": 1,
+  "places": [
+    {
+      "id": "42b9bbe3-f763-4b46-8922-53702bf658cb",
+      "name": "姫路城",
+      "region": "JPN 兵庫県",
+      "source": "",
+      "areas": [
+        {
+          "type": "circle",
+          "lat": 34.83687835439739,
+          "lng": 134.6935844421387,
+          "radius": 900,
+          "areaId": "8930f1b5-d460-4eba-9070-ceb2c264abd5",
+          "areaName": "範囲1"
+        },
+        {
+          "type": "polygon",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  134.68963623046878,
+                  34.8299741355934
+                ],
+                [
+                  134.69229698181155,
+                  34.8293752730041
+                ],
+                [
+                  134.6913528442383,
+                  34.8261695227385
+                ],
+                [
+                  134.6884346008301,
+                  34.82662749470237
+                ],
+                [
+                  134.68963623046878,
+                  34.8299741355934
+                ]
+              ]
+            ]
+          },
+          "areaId": "f59ac343-39a5-4842-851d-aa79406d68f7",
+          "areaName": "範囲2"
+        }
+      ]
+    },
+    {
+      "id": "0a40db31-5bbe-4086-8200-80b2be9af8f1",
+      "name": "彦根城",
+      "region": "JPN 滋賀県",
+      "source": "",
+      "areas": [
+        {
+          "type": "circle",
+          "lat": 35.27638570307148,
+          "lng": 136.2528705596924,
+          "radius": 718,
+          "areaId": "8ced8cc0-b03e-4910-8fe8-4701c3642ab4",
+          "areaName": "範囲1"
+        },
+        {
+          "type": "polygon",
+          "geometry": {
+            "type": "Polygon",
+            "coordinates": [
+              [
+                [
+                  136.25977993011477,
+                  35.274318609129345
+                ],
+                [
+                  136.26326680183413,
+                  35.273074823794694
+                ],
+                [
+                  136.26289129257205,
+                  35.27162955628285
+                ],
+                [
+                  136.25923275947574,
+                  35.2731361376038
+                ],
+                [
+                  136.25977993011477,
+                  35.274318609129345
+                ]
+              ]
+            ]
+          },
+          "areaId": "d7af92da-351d-4837-9d3b-227399370fec",
+          "areaName": "範囲2"
+        }
+      ]
+    },
+    {
+      "id": "7ca6e497-0f2d-463c-983f-a7da40b9136d",
+      "name": "松江城",
+      "region": "日本",
+      "source": "",
+      "areas": [
+        {
+          "type": "circle",
+          "lat": 35.47468574385822,
+          "lng": 133.05050611495975,
+          "radius": 900,
+          "areaId": "daeb05be-132f-4c2d-aaeb-727e9bb960c7",
+          "areaName": "範囲1"
+        }
+      ]
+    },
+    {
+      "id": "70c16263-76c4-4f0f-935a-06ec6fcdf86e",
+      "name": "松本城",
+      "region": "JPN 長野県",
+      "source": "",
+      "areas": [
+        {
+          "type": "circle",
+          "lat": 36.2386217,
+          "lng": 137.9688842,
+          "radius": 500,
+          "areaId": "6311b46b-2e9c-4cef-bc93-d6962c72d389",
+          "areaName": "範囲1"
+        }
+      ]
+    },
+    {
+      "id": "ed96d439-7ecc-44ab-b606-e166b7231513",
+      "name": "犬山城",
+      "region": "JPN 愛知県",
+      "source": "",
+      "areas": [
+        {
+          "type": "circle",
+          "lat": 35.38780794581398,
+          "lng": 136.9393873214722,
+          "radius": 1000,
+          "areaId": "c856e07c-1b50-4266-8250-ff3f4f1fe4eb",
+          "areaName": "範囲1"
+        }
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "id": "179cfb38-d6c3-4ea8-ab98-baa408c5c551",
+      "members": [
+        {
+          "placeId": "42b9bbe3-f763-4b46-8922-53702bf658cb",
+          "required": false
+        },
+        {
+          "placeId": "0a40db31-5bbe-4086-8200-80b2be9af8f1",
+          "required": false
+        },
+        {
+          "placeId": "7ca6e497-0f2d-463c-983f-a7da40b9136d",
+          "required": false
+        },
+        {
+          "placeId": "70c16263-76c4-4f0f-935a-06ec6fcdf86e",
+          "required": false
+        },
+        {
+          "placeId": "ed96d439-7ecc-44ab-b606-e166b7231513",
+          "required": false
+        }
+      ],
+      "name": "国宝５城",
+      "minVisits": 0,
+      "source": ""
+    }
+  ]
+}
